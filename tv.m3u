@@ -1,42 +1,226 @@
-#EXTINF:-1 tvg-id="10" tvg-name="GTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=DzepziTnLiow5A1ohb6zspELvVUe9g7mSrnCMXwnErpSyg2ZIgqeubkRujhlU2bJTbBZUxwaWvJMLE6NpzIVKV-skrOlRoNTqbOOTn46RKqOrw7-fs9sW2jm6r3D2ILBHAqisfOWtzQTGHJ9hlaqAgbBUjWQXz-eOveZrLNOFKXLbRMeONBRk1PJCUuPvsPR9n_qHrvg7FOjMf4tI258JXKYS7cA4afv9AM7ta_zhbc" group-title="Indonesia - Entertainment",GTV
-https://astatv.karaa.web.id/api/s/10.m3u8
-#EXTINF:-1 tvg-id="2831" tvg-name="MD.tv" tvg-logo="https://astatv.karaa.web.id/api/lg?t=3mpdMWYQFptELJfkg6R1AlcVvx38zn9vc9x3K69H_1pK4QcxmehTeL9YtohmPG_y1MU8Z0ZnJvj8M4QTYQd6f8CQpiYdPIav3AJ0IcOyy1ibsEL4wpdGWME428WBJ-8HUxwdDJYekP5-cnzkMBYEMsH52I1Q0wDICzjy8zQUTDcd0tD_X3m9beIH_QBrnFC0o8VVCgcsHNaO0iIPIH8aBtYnw4iAx3RPwCljPjfJzVc" group-title="Indonesia - Entertainment",MD.tv
-https://astatv.karaa.web.id/api/s/2831.m3u8
-#EXTINF:-1 tvg-id="9" tvg-name="MNCTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=BxiBpltvSHmNIMl0ik_9M1QM_mtZV6JOvyOtAMpnvloxC8HFd09O3PQ0LDgnwma-J3REXDQix3JkaZo0TahKLg1_w-KI89QdajJvl7ADLbu80jf-j6XAZBJBBNdytNY9ykdcClN6pvpOYwh3PDooQGrIjjGLIIcvEByiVolUVu8KMrNIHjcITSiGSphFMUWupn3qLOZhLVheOP__nQR7Ss1jXcvQ8kiwGVoJmBnhGyw" group-title="Indonesia - Entertainment",MNCTV
-https://astatv.karaa.web.id/api/s/9.m3u8
-#EXTINF:-1 tvg-id="6" tvg-name="RCTI" tvg-logo="https://astatv.karaa.web.id/api/lg?t=8i9aWuH_tixMxDpLgeEDISxDciwBNn5LAXEbdCBniAr__kL4HAfpiqShkIFmJc2pMX7Sv75qmII9C4aNllehpS3558sm0fRCng-ivIGGIiIk-X71nCwse6Wp_T6lFdS1XlcWEKplmMh_PLCnMA88jDqQXIA38TVrlbMarRwC9tGmPSvnzzbelnlhGiSkBZxTo8O2tgWeGq-Is_3PzMYZ3-yGn6y7__CfcVaylirBx9A" group-title="Indonesia - Entertainment",RCTI
-https://astatv.karaa.web.id/api/s/6.m3u8
-#EXTINF:-1 tvg-id="1053" tvg-name="Indosiar" tvg-logo="https://astatv.karaa.web.id/api/lg?t=KZlcwvP4f-K-PChHAkhG7Yohu0Hjq6wFQuvmucDGrnkl8NDhVISoRFNgT2s9E4vr5ysaQwVG3eXwPBUW0_MegkKpfM-F-JkeD0BWx6SOKpKCJAdfG9oGV8sVfl7yJ0UzIfSEwZA63uKVRhu05BtbIHzJo11z-Xysw1C36eQW6YqOQMj9t9-sPJe7hLZ3QXY2KIzmbr-841BPssH4HyRWU87wup1j9lnz4cHZItMXQO0" group-title="Indonesia - Entertainment",Indosiar
-https://astatv.karaa.web.id/api/s/1053.m3u8
-#EXTINF:-1 tvg-id="950" tvg-name="mOji" tvg-logo="https://astatv.karaa.web.id/api/lg?t=amzgiaL3ztFQwySJB8pWMfZLIypunCqT60v_i5qjsZDWJblVKJMjiJJ5lV-NSZTjqu3aaltEkrph7ziG5XVb0qPVlmj7Zq3c96Y46yqf5p2Xvp5bU5_pvYokx3j4xnAxDskGJRAHLyQz5yqOLiEd5tLMrbeVLKg1GSSP-y23X2NmR5_jnmY8786ZmWS-e8SkOis3dS9DVYZIJZZQvlgg9fspmQZw5UxbKbeRHQgh8vE" group-title="Indonesia - Entertainment",mOji
-https://astatv.karaa.web.id/api/s/950.m3u8
+#EXTINF:-1 tvg-id="RCTI.id" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/RCTI.png",RCTI (R+)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+http://qtv.my.id/vision/index.m3u8?id=1
+
+#EXTINF:-1 tvg-id="MNCTV.id" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/MNCTV.png",MNC TV (R+)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=2
+
+#EXTINF:-1 tvg-id="GTV.id" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/GTV.png",GTV (R+)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+http://qtv.my.id/vision/index.m3u8?id=3
+#https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
+
+#EXTINF:-1 tvg-id="iNews.id" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/iNews.png",iNews (R+)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+http://qtv.my.id/vision/index.m3u8?id=4
+#https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
+
+
+<=============================================================================================================================================>
+
+#EXTINF:-1 tvg-id="TransTV.id" tvg-logo="https://www.transtv.co.id/themes/v25.7/src/assets/logo/01-ttv.png",TransTV (detik)
+#EXTGRP:Indonesia Channels
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#EXTVLCOPT:http-user-agent=VideoPlayer/4.3.0-WITH_ADS
+https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100_sleng.m3u8
+
+#EXTINF:-1 tvg-id="Trans7.id" tvg-logo="https://www.transtv.co.id/themes/v25.7/src/assets/logo/01-t7.png",Trans7 (detik)
+#EXTGRP:Indonesia Channels
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#EXTVLCOPT:http-user-agent=VideoPlayer/4.3.0-WITH_ADS
+https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
+
+
+<=============================================================================================================================================>
+
+#EXTINF:-1 tvg-id="Indosiar - [Channel 78].id" tvg-name="Indosiar" tvg-logo="https://www.indosiar.com/assets/favicon.png",Indosiar (V+)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=9
+https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
+
 #EXTINF:-1 tvg-id="871" tvg-name="SCTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=LALT5TUyivTpTOUjcMS1wxEZvMXC5lOuk-CE_nPGcyMJXLDWTV15brzsjGiCBWG11Verwtd3jKe8RFpP7Hki6jbtp4hERUZ4Z3EvJLwmX4aIY0eKEYvNv9riZlz3AqOAZseArXO48mG9gyHqxdgGMTeH8Fp7ejbon3XWuX5Nn-YUENCiLKc1LziKnXngdYsQfY0jnskChR6s7oF5BEdYGnolnK0e1-SD_-hWhxaRhlQ" group-title="Indonesia - Entertainment",SCTV
 https://astatv.karaa.web.id/api/s/871.m3u8
-#EXTINF:-1 tvg-id="725" tvg-name="MNC Entertainment" tvg-logo="https://astatv.karaa.web.id/api/lg?t=4zAG0dlmn2OStnhsPrRZPZseMXYtCgYHOp6DXVfpfoe9uqU6bLzbu998cUIW_sY8bd9AyesK-F-9ZpcAWxzPO8F_YJMOfb2_BuawO473sn9NzeuWafoU7qUTaV3AhujSlvKiQvyP83RlLJl6wYKUSSrxez45mdT58HFF5a2NQ7F8q_HjOfUecovM_9uEyxo-6YV67Ycw47QOZXLybFu67kfx-0PTOwTvlmKaCxBhSo8" group-title="Indonesia - Entertainment",MNC Entertainment
-https://astatv.karaa.web.id/api/s/725.m3u8
-#EXTINF:-1 tvg-id="5474" tvg-name="Berita Satu" tvg-logo="https://astatv.karaa.web.id/api/lg?t=esFnrHkaLLUi98dHN4sTG5pIkCvKMoNZDO9dctweFJRq7f7DecF1rnVUfiwMqBwmAU54l3bExoqIUfzH30hpY5HXANs_bhAE4S3Nn5kV3UpcgLnQnpZNvMb4W9d2ksh7XiBN_VXvMdgs9IDCdxhDFUyANg9XrSGe6uyL5TjniBSpQDIFuyjnjDfRRrgyN16kSQlyBsb2WkINnYcfiPx4DMRwI5T0Ma_mhjVG_hnMcO0" group-title="Indonesia - News/Berita",Berita Satu
-https://astatv.karaa.web.id/api/s/5474.m3u8
-#EXTINF:-1 tvg-id="27" tvg-name="CNBC" tvg-logo="https://astatv.karaa.web.id/api/lg?t=5jpBE6fltBgJjJuZyrMx20Gu2GrVTmb8TFmfV_B5JTmNeI19lAn7g4Avmuh5hdcGqQliLUZE1RrGRFKCZPmfU1eE2gduivxE3aZMB5_sccf4DF1RZGjbRUcfiudTXIxnJH4f-V9kVXnsSaaE222-KBzTM9SWmHXiDXDSXbmN8SPjQrR02Fw70e0vYJC1LAE7TIRs9y7fgbvk4zjCoUZmwWP7-VX3yU_c_lPi5fJgk7M" group-title="Indonesia - News/Berita",CNBC
-https://astatv.karaa.web.id/api/s/27.m3u8
-#EXTINF:-1 tvg-id="26" tvg-name="CNN" tvg-logo="https://astatv.karaa.web.id/api/lg?t=NGm1T9OdzkCpZ7oXfAywc-3K6os64dLwOOG5XIXNmQvcqJ6kCteJSDo1W6MisyQV2pxh_HAk_26KwmdG4Madfrb6wgbQrZTYl0JbBQ8VyEm7pq1nTnSs4XVtdO7kYb-y9MBF7GmX6tJQVvD4rqCLp8OMpDhQ-v8Fw9nJeVHTFw3DuRFq8cJzCK4N16EWSftrXqpts7zwJz4jLDT4KTwEKOD7evx1_ag958PmzMSrdi0" group-title="Indonesia - News/Berita",CNN
-https://astatv.karaa.web.id/api/s/26.m3u8
-#EXTINF:-1 tvg-id="5106" tvg-name="iNews" tvg-logo="https://astatv.karaa.web.id/api/lg?t=pve89DMkksSIjsKIQqjgdOGP_5Dj6aL5LzCoahXZeHBQt_swiTOL6YyfhSyBxgHyZtODAvG8seAdIs9beIsgMK_RQAIc9W9K6_Q8pwIBkXq3k1qaQuoKwzRev1NhmNt-7h__jqLDlsQudrueZ-TU9AoE6XRVsHDPgxzra3JY44e7LRDp8jgihXgcvmxS6MYObprFrXfrcesxPoxm3iMFOQoEGWO4gQwUbP2LjIquWWw" group-title="Indonesia - News/Berita",iNews
-https://astatv.karaa.web.id/api/s/5106.m3u8
-#EXTINF:-1 tvg-id="18" tvg-name="KompasTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=u249JmDpTkMK5_W8-2ovTVmfH04o3FstDXIW8ggcBRREmiKZygRaI8mnQfU4JSlXn78RjfyqPUn63HgqLvDkkPlq1o0iUcDDUUZUeDU13OQbn15TOeTmRq52dcJq0vxZaYo5AR4Fq9xR2-i6XPkIofJBErSmS2Ik7BTXNYXm2RX9agQ_LW3hBkXzk3RRDJ0UJbRfI8dISLBkpoywqGduRJ0czq_lFBsDctZiMKeBXVM" group-title="Indonesia - News/Berita",KompasTV
-https://astatv.karaa.web.id/api/s/18.m3u8
-#EXTINF:-1 tvg-id="14" tvg-name="MetroTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=gLO9Q1iBl14vD2Vw2IyWpQppMiTkwSyFVKFpfbPZYyDQDj7WisSLphD5KsTU4jVRVKK6w8twy2G8DlkxIz3En38rQ5Esx3_8OPFeH-E5Q3b2GuS9DK3PFi3e9DGCtwYBeL6wqq01YB-5E-rLdkL4uUCieUkXG1RPS47ZZ91slTBiDpt0WZIevXO8t7skL2knIzhT8CsKAlZt05sj4TWYusluFv4zs_3rCAjqxrN4DK4" group-title="Indonesia - News/Berita",MetroTV
-https://astatv.karaa.web.id/api/s/14.m3u8
-#EXTINF:-1 tvg-id="12" tvg-name="tvOne" tvg-logo="https://astatv.karaa.web.id/api/lg?t=iuuz-1cYq1GT-IuBauOc1QIKlbBQoObjzMznZ_RKo2FCVYXm21M41rncVd25C8pYNoay78yYWvGQXO1XXmAcUzcUA_E5N5Qunt5XpLaWx7bQ2Ii_mW6tpeFchEr3Y40aD6nuBvbTtZ00M_bD_ZvLJO4p4jXJkkj9Gavm_HaXpfrrU5B6F1KrVKsD8IXDSweT4RWx_La2LZddTMGN8zplImFA0YGhKB4QsmtxisWsDHY" group-title="Indonesia - News/Berita",tvOne
-https://astatv.karaa.web.id/api/s/12.m3u8
-#EXTINF:-1 tvg-id="17" tvg-name="TVRI Nasional" tvg-logo="https://astatv.karaa.web.id/api/lg?t=y9kj5qQQsdRuwnmqGHBAganNDx7EShKbngsb8BrTbp-imlaBSRJ42trvQvPg8diej0-QfmpQ1I_BRM8M1blEOhBdic2vewbSXeuQHkYU-WhIvXdY-F5J3H_KUge9pvVQ6H5LrZoqHeOXso3uhnchM_XwSutcbiXxFxKI0if5GqGLNibKinSgNDuUkOKlyJQCQBKKpRmx3vNYyT_U95hyP7LDcQFAY-rOXK80uAi3Oa4" group-title="Indonesia - News/Berita",TVRI Nasional
-https://astatv.karaa.web.id/api/s/17.m3u8
-#EXTINF:-1 tvg-id="77" tvg-name="ALJAZEERA" tvg-logo="https://astatv.karaa.web.id/api/lg?t=Hj9_VaaofQ7hOOLl2PVWrJPd26r2Aj7wbEQrtxYwfkEFk-0Za0l8woN5Go8Vo4QHaiVaGFW5l-q9s0NXtB70eB4yxt7bMNuT6udZmmqUETS6hskviH1ldPhCXVaQVCHPlqUeVPP151ujLk5A60FQiA8M0n1Y-siWEJX43f8IldLjP2YnF1HLoaTNeBqwSAqCy3qyPP7u_6yi96c6-TaAONET1rCPcs-cwkjepdHcn9s" group-title="Indonesia - News/Berita",ALJAZEERA
-https://astatv.karaa.web.id/api/s/77.m3u8
-#EXTINF:-1 tvg-id="28" tvg-name="BTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=qaA5ApWTO22cp6ar-nkauFiINk80mJLHc7_N51ERQSCc4lFtKfWXoseYpFMoaMciPBXI_kTCuvCwQI_9e2lam4RIEjbdH3TSTybW9OjI6Q2wNBUJmPmhAQMgMU8Ce8OU4I5Tc_THqSpUVHSVsVBKeLvoSotVy7nyn34mBJGl_fbkoiCcjMoD83ziyprwOMlx0x_UszJAajwxxVtBlDWtGiTDdQ0SM8QwmfsGDLw2qwI" group-title="Indonesia - News/Berita",BTV
-https://astatv.karaa.web.id/api/s/28.m3u8
-#EXTINF:-1 tvg-id="30" tvg-name="Nusantara TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=k1xIAEYYSlVzjC_P-1BAgveKkM2DhNecsGUft7FRYTPTi5PKwvEm2kqGlIHMT0306LugsdpToNP_GpdZ6ZDEcZdp_VTUQrfMxPVtAVbLGczM3MzPh-6Ndd3G0YthtxmDp_y4rDrHbjpvYhT3PF4s5Dftu8_AV5JNuzlSk4MCWyYLg1B61abtOnNHGUagmNzZN62Ccz-slsPi3Jrbdgif5ApUD7gwfqEMxLn2qYT9GkI" group-title="Indonesia - News/Berita",Nusantara TV
-https://astatv.karaa.web.id/api/s/30.m3u8
-#EXTINF:-1 tvg-id="21" tvg-name="RTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=kLh7wCvJsLN6vKe-pMmVGJafHy8bbg3___HVdfzb_ok-W2tUsG37msjPnVOmJihhQMl6tsvI67maD5RyU0e4BMCHzdpnxKdnADmld-dV4b4BbkvOIHFgex8nJPt9_17c-Ud5GYmmCG9dre7yoc9fVkqgqcoFO3pLrfb3hiv87DQ_l3YSYta4Fy_BA3pUGUo0m7GRQ-k6LZIIHvX4Sdt60hLKBvXTUtQ4Qx8dimrovWk" group-title="Indonesia - TV Nusantara",RTV
-https://astatv.karaa.web.id/api/s/21.m3u8
-#EXTINF:-1 tvg-id="65" tvg-name="Garuda TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=G8fwYC6Q_97xk81i5PaDlYBY0-vg0DfMEt_tnphg__afcwpbPf43SyNijelXhFrDrpj4fAdrXDBgvqDVGfINMRNgxCKgU5P7IgXMviDq9SoOrrNLSwwhR614BBccvIx-Yf7OMaaVC3LhSMr6V1xz0PJwJhbeE8pBGeEafdkLZ2WeEzygDIry-X2YLGSww-MdSOM5qXwrGQMo6Z9aQB4BQTcbSxE5sXugmLgVsXh7MbU" group-title="Indonesia - TV Nusantara",Garuda TV
-https://astatv.karaa.web.id/api/s/65.m3u8
+
+#EXTINF:-1 tvg-id="ANTV.id tvg-url="tvg-url="https://bit.ly/IndonesiaEpg" tvg-logo="https://www.an.tv/img/logo-antv.svg",ANTV (V+)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
+
+#EXTINF:-1 tvg-id="CNNIndonesia.id" tvg-logo="https://cdn.cnnindonesia.com/cnnid/images/logo_cnn_fav.png?v=12.6.0",CNN Indonesia (detik)
+#EXTGRP:Indonesia Channels
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://video.detik.com/
+https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8
+
+#EXTINF:-1 tvg-id="CNBCIndonesia.id" tvg-logo="https://cdn.cnbcindonesia.com/cnbc/images/logo/2026/favicon.png?v=7.0.6",CNBC Indonesia (detik)
+#EXTGRP:Indonesia Channels
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://video.detik.com/
+https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
+
+
+<=============================================================================================================================================>
+
+#EXTINF:-1 tvg-id="MetroTV.id" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_107.png",Metro TV (dens)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/54/BN_Channel.png/revision/latest?cb=20230124080830",BN Channel (dens)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h108/index.m3u8
+
+#EXTINF:-1 tvg-id="MetroTV.id" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501720_tvchannels_v1.jpg",Magna TV (dens)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
+https://op-flashcon-digdayahd-1.dens.tv/h/h24/index.m3u8
+
+
+<=============================================================================================================================================>
+
+#EXTINF:-1 tvg-id="tvonenews.com" tvg-logo="https://www.mncvision.id/userfiles/image/channel/tvone.png",TV One (dens)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-referrer=http://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+http://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8
+
+#EXTINF:-1 tvg-id="KompasTV.id" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_106.png",Kompas TV (dens)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
+#EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0"}
+https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8
+
+#EXTINF:-1 tvg-id="GarudaTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/qtIYvE-mjwMPwd-VUxilo2gFiAI=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/18162/b4bea2.png",Garuda TV
+#EXTGRP:Indonesia Channels
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:contentlookup=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hgmtv.com:19360/garudatvlivestreaming/480p.m3u8
+
+#EXTINF:-1 tvg-id="Indonesiana TV" tvg-logo="https://layarceritaperempuan.indonesiana.tv/_nuxt/img/logo-indonesianatv-fit.0d9697f.png",Indonesiana TV
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-referrer=https://indonesiana.tv
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0
+https://tvstreamcast.com/indonesiana.m3u8
+
+#EXTINF:-1 tvg-id="BTV.id" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_103.png",BTV (dens)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://op-flashcon-digdayahd-1.dens.tv/h/h313/S2/mnf.m3u8?app_type=web&userid=lite&chname=BTV
+
+#EXTINF:-1 tvg-id="" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://object-streamo.emonaja.com/img/moji.png", MOJI (dens)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8
+
+#EXTINF:-1 tvg-id="auto.nusantara.tv.2" tvg-logo="https://iili.io/2gSbSY7.png",ntv (dens)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
+https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8
+
+
+<=============================================================================================================================================>
+
+#EXTINF:-1 tvg-id="TVRI.id" tvg-name="" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_118.jpg",TVRI NASIONAL (dens)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1|user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1","user-agent":"DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1"}
+https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8
+#https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+
+#EXTINF:-1 tvg-id="TVRI.id" tvg-name="" tvg-logo="https://klik.tvri.go.id/po-content/uploads/sumbar.png",TVRI Sumatera Barat
+#EXTGRP:Local Channels
+#EXTVLCOPT:http-user-agent=TVRIKLIK/7.0 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#EXTVLCOPT:http-referrer=https://klik.tvri.go.id/
+https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/TVRI-World.svg/500px-TVRI-World.svg.png",TVRI WORLD
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=TVRIKLIK/7.0 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#EXTVLCOPT:http-referrer=https://klik.tvri.go.id/
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
+
+#EXTINF:-1 tvg-id="TVRI.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/windozalmi/Galery-Saya/refs/heads/Playlist/TVRI_Sport_2022.png",TVRI Sport
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=TVRIKLIK/7.0 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#EXTVLCOPT:http-referrer=https://klik.tvri.go.id/
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
+
+
+<=============================================================================================================================================>
+
+#EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_116.png", MDTV NET (dens)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1|user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1","user-agent":"DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1"}
+https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
+
+#EXTINF:-1 tvg-id="Indonesiana TV" tvg-url="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/IndonesianaTV.png",Indonesiana TV
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:143.0) Gecko/20100101 Firefox/143.0
+https://tvstreamcast.com/indonesiana.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Oxygen TV" tvg-logo="https://www.oxygen.id/public/assets/logo_oxygen.png",Oxygen TV
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
+#EXTVLCOPT:http-referrer=https://oxygentv.id/
+#EXTVLCOPT:http-origin=https://oxygentv.id
+https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8
+https://why.biz.id/Iptv/oxygen.php?id=oxygentv
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA6BYfiq2PIJR7wSvY-Dl_0DRHAYBZxepdWnvSgUxm7g&s=10",TRIBUN NEWS
+#EXTGRP:Indonesia Channels
+https://d1zhs9dfs6uqpg.cloudfront.net/hls/X16J4FID/X16J4FID_720p30.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zDD817V.png",RRI NET
+#EXTGRP:Indonesia Channels
+#https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/c4qsxIn.png" ,BERITA SATU (dens)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1|user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1","user-agent":"DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1"}
+https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8
+
+#EXTINF:-1 tvg-id="auto.lingkar.tv" tvg-logo="https://lingkartv.com/assets/img/logo-square.png",Lingkar TV
+#EXTGRP:Indonesia Channels
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+https://lingkartv.my.id/hls/lingkartv.m3u8
