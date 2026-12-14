@@ -2,13 +2,11 @@
 #EXT-X-VERSION:5
 #EXT-X-MEDIA-SEQUENCE:0
 #EXT-X-ALLOW-CACHE:YES
-#EXT-X-TARGETDURATION:11 
+#EXT-X-TARGETDURATION:11
 #EXTINF:10.080000, 
 billed-msg="Welcome To Itz Play by.itz reisa (Facebook : Itz Play)"
 
 /////////////////////////////////////////////////////////////////////////////////////// Indonesia ////////////////////////////////////////////////////////////////////////////////////////////////////
-
-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JVZdVBa.jpeg" tvg-id="itzplay.id" group-title="Indonesia", Tribunnews.Com
 https://d1zhs9dfs6uqpg.cloudfront.net/hls/X16J4FID/X16J4FID_720p30.m3u8
@@ -5335,7 +5333,6 @@ https://playback.livetl001.com/live/6a439a7fb89dded67b208b87.m3u8
 
 #EXTINF:-1 group-title="Sports Live Event" tvg-logo="",19:00 04/09 Pattani vs BG Pathum United (Người Kiến) (HD) [flv]
 https://playback.livetl001.com/live/6a439a7fb89dded67b208b87.flv
-
 #EXTINF:-1 group-title="Sports Live Event" tvg-logo="",16:30 04/09 Beijing Shougang Ducks vs Liaoning Flying Leopards (Naruto) (FHD) [hls]
 https://playback.livetl001.com/live/6a77144762ca98f0944094c0_1080p.m3u8
 
@@ -5348,7 +5345,3 @@ https://playback.livetl001.com/live/6a77144762ca98f0944094c0.m3u8
 #EXTINF:-1 group-title="Sports Live Event" tvg-logo="",16:30 04/09 Beijing Shougang Ducks vs Liaoning Flying Leopards (Naruto) (HD) [flv]
 https://playback.livetl001.com/live/6a77144762ca98f0944094c0.flv
 #EXTM3U
-
-
-
-
