@@ -8,7 +8,7 @@ billed-msg="Welcome To Itz Play by.itz reisa (Facebook : Itz Play)"
 
 /////////////////////////////////////////////////////////////////////////////////////// Indonesia ////////////////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 group-logo="" group-title="
+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JVZdVBa.jpeg" tvg-id="itzplay.id" group-title="Indonesia", Tribunnews.Com
 https://d1zhs9dfs6uqpg.cloudfront.net/hls/X16J4FID/X16J4FID_720p30.m3u8
@@ -1131,16 +1131,6 @@ http://mag.king-4k.cc:80/live/C1645263A1D245C/1sFTVBSVCP/1505849.ts
 
 /////////////////////////////////////////////////////////////////////////////////////// Football National Team ////////////////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 group-logo="" group-title="
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Football National Team", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Football National Team", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
-
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Football National Team",  ▎
 
 (Play)
@@ -1220,14 +1210,6 @@ https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 (Play)
 
 /////////////////////////////////////////////////////////////////////////////////////// World Sports ////////////////////////////////////////////////////////////////////////////////////////////////////
-
-#EXTINF:-1 group-logo="" group-title=""
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="World Sports", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="World Sports", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
 
 ----------------------------------------------------------------------------------------Sports Omam----------------------------------------------------------------------------------------
 
@@ -2000,16 +1982,6 @@ http://rocketfx.uk:8080/henry/henry/357498
 
 //////////////////////////////////////////////////////////////////////////Volleyball///////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 group-logo="" group-title""
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Volleyball",, ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Volleyball", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
-
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Volleyball",
 
 (Play)
@@ -2321,14 +2293,6 @@ __________________________________________Formula 1_____________________________
 
 ////////////////////////////////////////////////////////////////////////// beIN Sports ///////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="beIN Sports", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="beIN Sports", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
-
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="beIN Sports",beIN Sports
 
 (Play)
@@ -2546,14 +2510,6 @@ https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/101.m3u8
 
 /////////////////////////////////////////////////////////////////////////////////////// Channel Lokal Indonesia ////////////////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Channel Lokal Indonesia", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Channel Lokal Indonesia", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
-
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Channel Lokal Indonesia",
 
 (Play)
@@ -2677,14 +2633,6 @@ https://d1211whpimeups.cloudfront.net/smil:rtbgo/playlist.m3u8
 https://d1211whpimeups.cloudfront.net/smil:rtbgo/chunklist.m3u8
 
 //////////////////////////////////////////////////////////////////////////////// Malaysia /////////////////////////////////////////////////////////////////////////////////////////////
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Malaysia", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Malaysia", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Malaysia",
 
@@ -2863,15 +2811,7 @@ https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
 https://d25tgymtnqzu8s.cloudfront.net/smil:berita/manifest.mpd
 http://tvking.xyz:8080/Azman7/3890096/8473
 
-////////////////////////////////////////////////////////////////////////////////////// News CNN /////////////////////////////////////////////////////////////////////////////////////////////
-
- #EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="News CNN", ---Donasi Itz Play Via Saweria--- 
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8  
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="News CNN", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)  
+////////////////////////////////////////////////////////////////////////////////////// News CNN ///////////////////////////////////////////////////////////////////////////////////////////// 
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="News CNN", 
 
@@ -3011,14 +2951,6 @@ https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01
 
 /////////////////////////////////////////////////////////////////////////////////////// Cambodia ////////////////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Cambodia", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Cambodia", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
-
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Cambodia",
 
 (Play)
@@ -3068,14 +3000,6 @@ https://stream.pdtvhd.com/LiveApp/streams/ntvhd.m3u8
 https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
                 
 /////////////////////////////////////////////////////////////////////////////////////// SPOTV ////////////////////////////////////////////////////////////////////////////////////////////////////
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="SPOTV", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="SPOTV", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="SPOTV",
 
@@ -3179,13 +3103,6 @@ https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd
 
 ////////////////////////////////////////////////////////////////////////////////////// Football Club Channel /////////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Football Club Channel", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Football Club Channel", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Football Club Channel",
 
@@ -3249,14 +3166,6 @@ http://vipapyenhmw.top:8080/brejna/6yGNnFuahuTG/136474
 http://vipapyenhmw.top:8080/brejna/6yGNnFuahuTG/83026
 
 /////////////////////////////////////////////////////////////////////////////////////// Sky Sports ////////////////////////////////////////////////////////////////////////////////////////////////////
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Sky Sports", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Sky Sports", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Sky Sports",
 
@@ -3589,14 +3498,6 @@ http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19127/index.m3u8
 
 ////////////////////////////////////////////////////////////////////////// Mr.Bean ///////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Mr.Bean", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Mr.Bean", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
-
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Mr.Bean",
 
 (Play)
@@ -3610,14 +3511,6 @@ https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg0
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8 
 
 /////////////////////////////////////////////////////////////////////////////////////// Islamic Religius ////////////////////////////////////////////////////////////////////////////////////////////
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Islamic Religius", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Islamic Religius", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Islamic Religius",
 
@@ -3668,14 +3561,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sunna-tv/4c4285a859e7a6e9772b
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-quran-tv/5ade268066b7ec605d753d973d37e0e5/index.mpd
 
 /////////////////////////////////////////////////////////////////////////////////////// TVRI Lokal ////////////////////////////////////////////////////////////////////////////////////////////////////
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="TVRI Lokal", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="TVRI Lokal", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="TVRI Lokal",
 
@@ -3776,13 +3661,6 @@ https://ott-balancer.tvri.go.id/live/eds/Kepri/hls/Kepri.m3u8
 
 /////////////////////////////////////////////////////////////////////////////////////// Singapore ////////////////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Singapore", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Singapore", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Singapore",
 
@@ -3905,13 +3783,6 @@ https://tglmp01.akamaized.net/out/v1/de55fad9216e4fe7ad8d2eed456ba1ec/manifest.m
 
 /////////////////////////////////////////////////////////////////////////////////////// North Korea ////////////////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="North Korea", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="North Korea", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="North Korea",
 
@@ -3927,13 +3798,6 @@ https://kctv.koryofront.org/stream/index.m3u8
 https://streamer.nknews.org/tvdash/stream.mpd
 
 /////////////////////////////////////////////////////////////////////////////////////// E-Sports ////////////////////////////////////////////////////////////////////////////////////////////////////
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="E-Sports", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="E-Sports", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="E-Sports",
 
@@ -3954,14 +3818,6 @@ https://cdnbal1.indihometv.com/atm/DASH/maxstreak/maxstreak-avc1_2500000=7-32777
 https://op-flashcon-digdayahd-1.dens.tv/h/h246/index.m3u8
 
 /////////////////////////////////////////////////////////////////////////////////////// Sports DAZN /////////////////////////////////////////////////////////////////////////////////////////////
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Sports DAZN", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Sports DAZN", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Sports DAZN",
 
@@ -4002,13 +3858,6 @@ https://ac-003.live.p7s1video.net/63f8995e/t_003/dazn-fast-hd/cenc-default.mpd
 
 /////////////////////////////////////////////////////////////////////////////////////// Movies HBO ////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Movies HBO", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Movies HBO", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Movies HBO",
 
@@ -4072,13 +3921,6 @@ http://line.mytvzone.xyz:80/live/jCp4YyMfXc/nowo2O4ogJ/671618.m3u8
 
 /////////////////////////////////////////////////////////////////////////////////////// Kids Cartoon Network ////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Kids Cartoon Network", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Kids Cartoon Network", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VdoyxKy.jpeg" tvg-id="itzplay.id" group-title="Kids Cartoon Network",
 
@@ -4104,14 +3946,6 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cn.smil/manifest.mpd
 http://58.82.168.138:5002/cs25.m3u8?token=guoziyun&gid=cs25&channel=zhongying 
 
 /////////////////////////////////////////////////////////////////////////////////////// Sports ESPN ////////////////////////////////////////////////////////////////////////////////////////
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Sports ESPN", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Sports ESPN", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VdoyxKy.jpeg" tvg-id="itzplay.id" group-title="Sports ESPN",
 
@@ -4147,17 +3981,6 @@ http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:05:54:42&stream=858552&ex
 
 /////////////////////////////////////////////////////////////////////////////////////// Football League UEFA ////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 group-logo="https://i.imgur.com/Q5vm7rz.png" group-title="Football League UEFA"
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Football League UEFA", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Football League UEFA", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••Champions League••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
-
-(Template)
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ptGBYoy.jpeg" tvg-id="itzplay.id" group-title="Football League UEFA", Champions League  ▎
 
@@ -4251,15 +4074,6 @@ https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
 
 (Play)
 
-/////////////////////////////////////////////////////////////////////////////////////// Football League AFC ////////////////////////////////////////////////////////////////////////////////////////
-
-#EXTINF:-1 group-logo="https://i.imgur.com/jeR2Het.png" group-title="Football League AFC"
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Football League AFC", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Football League AFC", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
 
 ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••Champions League Elite••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
 
@@ -4484,16 +4298,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fTLlKQW.jpeg" tvg-id="itzplay.id" group-title="Football League AFC", Saudi Pro League 🇸🇦  ▎Fancode 2
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
-/////////////////////////////////////////////////////////////////////////////////////// Football League CONMEBOL ////////////////////////////////////////////////////////////////////////////////////////
-
-#EXTINF:-1 group-logo="https://i.imgur.com/2AUQKhq.png" group-title="Football League CONMEBOL"
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Football League CONMEBOL", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Football League CONMEBOL", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
 ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••Argentine Primera División 🇦🇷••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
 
 (Template)
@@ -4522,13 +4326,6 @@ http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 
 /////////////////////////////////////////////////////////////////////////////////////// Kids & Animation ////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Kids & Animation", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Kids & Animation", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Kids & Animation",
 
@@ -4549,11 +4346,6 @@ https://foxkidstv.be:3369/stream/play.m3u8
 
 /////////////////////////////////////////////////////////////////////////////////////// Cinema (Sub & Dub Indo) ////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Cinema (Sub & Dub Indo)",--Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Cinema (Sub & Dub Indo)",--Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
 
 •••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••• Sub Indoneaia ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
 
@@ -4568,13 +4360,6 @@ https://aspaltvpasti.top/Vodlk21/play/aHR0cHM6Ly90djEyLmxrMjFvZmZpY2lhbC5jYy90b3
 
 /////////////////////////////////////////////////////////////////////////////////////// China ////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="China", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="China", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
 
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="China",
 
@@ -4637,16 +4422,6 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
 
 /////////////////////////////////////////////////////////////////////////////////////// Poland ////////////////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 group-logo="" group-title="
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Poland", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Poland", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
-(Template)
-
 #EXTINF:-1 tvg-logo="non" tvg-id="itzplay.id" group-title="Poland",
 
 (Play)
@@ -4662,17 +4437,8 @@ https://lowa8026-cmyk.github.io/tvpvod/399723.m3u8
 
 /////////////////////////////////////////////////////////////////////////////////////// Olimpiade ////////////////////////////////////////////////////////////////////////////////////////////////////
 
-#EXTINF:-1 group-logo="https://i.imgur.com/1roLbCi.png" group-title="Olimpiade"
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Olimpiade", ---Donasi Itz Play Via Saweria---
-https://raw.githubusercontent.com/Fireredst/Play-Stream/refs/heads/main/Plastream.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3USaIVw.jpeg" tvg-id="itzplay.id" group-title="Olimpiade", ---Donasi Itz Play Via Saweria---
-https://fireredst.github.io/Donasi-Itz-Play/video_20260709_233009_edit.mp4
-
 ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••Asian Games••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
 
-(Template)
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UhXLneJ.jpeg" tvg-id="itzplay.id" group-title="Olimpiade",Asian Games  ▎
 
