@@ -1,1144 +1,787 @@
-#EXTM3U
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",##### GENERAL #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704485.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] TVRI
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704487.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] TV9
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704486.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] DW
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704490.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] CNN
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704504.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FRANCE24
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704491.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] MNC NEWS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704489.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] KOMPASTV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704488.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] MNC ENTERTAINMENT
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704494.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FOX NEWS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704503.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] MNC SHOP SMART
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704493.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] AL JAZEERA ENGLISH
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704492.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] JAK TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704502.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] METRO TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704501.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] BERITA SATU
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704500.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] NHK WORLD PREMIUM
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704499.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] TV5 MONDE ASIA
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704498.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] NEWS ASIA CHANNEL
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704497.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] CNBC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704496.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] ABC AUSTRALIA PLUS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704495.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",#### KIDS #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704472.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] DISNEY JUNIOR
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704479.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] DISNEY XD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704478.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] BOOMERANG
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704477.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] WARNER TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704476.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] CARTOON NETWORK
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704475.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] NICKELODEON
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704474.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] DISNEY CHANNEL
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704473.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] ANIMAX
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704484.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] KIDS TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704483.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] BABY TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704482.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] NICK JR
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704481.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] MIAOMI
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704480.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",#### MOVIES ####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704449.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] CELESTIAL MOVIES
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704471.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FMN
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704470.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] AXN
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704469.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] HITS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704468.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] CINEMA WORLD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704467.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] DAAI TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704466.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] TVN
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704465.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] TVN MOVIES
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704464.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] HBO FAMILY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704463.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] HBO HITS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704462.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] HBO
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704461.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] ANTV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704460.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] THRILL
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704459.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] ZEE BIOSKOP
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704458.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] HBO SIGNATURE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704457.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FOX
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704456.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FOX MOVIES PREMIUM
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704455.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FOX FAMILY MOVIES
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704454.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FOX CRIME
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704453.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] CINEMAX
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704452.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FOX MOVIES ACTION
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704451.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] HITS MOVIES
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704450.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",#### SPORTS ####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704440.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] MNC SPORTS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704448.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] KIX
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704447.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FIGHT SPORTS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704446.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FOX SPORTS 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704445.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FOX SPORTS 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704444.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] BEIN SPORTS 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704443.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] BEIN SPORTS 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704442.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] SOCCER CHANNEL
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704441.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",#### ENTERTAINMENT ####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704401.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] NET.
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704439.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] EWTN
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704438.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] RTV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704437.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] HGTV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704435.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] MNC TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704434.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] RCTI
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704433.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] TRANSTV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704432.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] TV ONE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704431.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] AL QURAN AL KAREM
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704430.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] MUSLIM TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704429.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] ID X
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704428.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] OK TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704427.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] TAWAF TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704426.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] BANDUNG TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704425.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] TV MUHAMMADIYAH
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704424.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] TLC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704423.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] CCM
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704422.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] RISALAL TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704421.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] ZEE NEWS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704420.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] &TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704419.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] BALITV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704418.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] JTV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704417.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] TRANS7
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704416.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] SCM
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704415.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] MNC SHOP TRENDY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704414.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] SCTV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704413.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] GTV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704412.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] BESMART
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704411.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] CHANNEL V
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704410.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] VISION PRIME
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704409.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] LIFE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704408.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] INFOTAINMENT
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704407.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] ASIAN FOOD CHANNEL
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704406.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] LIFESTYLE FASHION
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704405.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] LIFETIME
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704404.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] SONY ONE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704403.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] FOX LIFE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704402.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",#### DOCUMENTAIRE ####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704393.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] ANIMAL PLANET
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704400.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] NAT GEO
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704399.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] NAT GEO PEOPLE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704398.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] CRIME INVESTIGATION
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704397.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] NAT GEO WILD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704396.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] DISCOVERY CHANNEL
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704395.ts
-#EXTINF:0 tvg-id="ext" group-title="[ID] INDONESIA",[ID] HISTORY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/704394.ts
-
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 1 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335322.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 1 HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335321.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 1 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335320.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 1 RAW
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335319.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 2 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335318.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 2 HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335317.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 2 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335316.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 2 RAW
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335315.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 3 EN SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335314.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 3 EN HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335313.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 3 EN HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335312.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 3 EN RAW
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335311.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 4 FR SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335310.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 4 FR HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335309.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 4 FR HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335308.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[LOCAL] BEIN MAX 4 FR RAW
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335307.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 01 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335306.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 01 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335305.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 01 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335304.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 01 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335303.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE]  BEIN MAX 02 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335302.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 02 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335301.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE]  BEIN MAX 02 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335300.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 02 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335299.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE]  BEIN MAX 03 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335298.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 03 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335297.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 03 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335296.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 03 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335295.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 04 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335294.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 04 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335293.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 04 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335292.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[BE] BEIN MAX 04 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1335291.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 1 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334864.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 1 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334863.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 1 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334862.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 2 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334861.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 2 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334860.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 3 EN SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334859.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 3 EN 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334858.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 3 EN HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334857.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 3 EN SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334856.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 4 FR 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334855.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 4 FR HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334854.ts
-#EXTINF:0 tvg-id="ext" group-title="BEIN AFRICA CUP 2025",[NX] BEIN MAX 4 FR  SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1334853.ts
-
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",####### BEIN SPORTS ᴴᴰ #######
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178456.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS NEWS ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178455.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS GLOBAL ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178454.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178453.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178452.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178451.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 4 ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178450.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 5 ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178449.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 6 ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178448.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 7 ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178447.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 8 ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178446.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 9 ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178445.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 XTRA ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178444.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 XTRA ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178443.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 XTRA ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178442.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 ENGLISH ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178441.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 ENGLISH ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178440.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 FRANCE ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178439.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 FRANCE ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178438.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 FRANCE ᴴᴰ
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178437.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",####### BEIN SPORTS SD #######
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178436.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS NEWS SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178435.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS GLOBAL SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178434.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178433.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178432.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178431.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 4 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178430.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 5 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178429.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 6 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178428.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 7 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178427.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 8 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178426.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 9 SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178425.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 XTRA SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178424.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 XTRA SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178423.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 XTRA SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178422.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 ENGLISH SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178421.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 ENGLISH SD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1178420.ts
-
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",##### AR - SPORT #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584511.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] EXTRA ACTION 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/606586.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] AL RABIAA SPORT UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/614442.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] LIBYA SPORT 1 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/703180.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] LIBYA SPORT 2 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584509.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] AL KASS 1 HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584498.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] AL KASS 2 HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584496.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",AR - AL KASS 3 HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1205204.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] AL KASS 4 HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584494.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] AL KASS 9 4K (LIVE EVENT ONLY)
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/881895.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] AL KASS 9 HD (LIVE EVENT ONLY)
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/881894.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] BAHRAIN SPORT 1 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584491.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] BAHRAIN SPORT 2 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584490.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] DUBAI RACING 1 TV HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584489.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] DUBAI RACING 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584488.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] DUBAI RACING 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584487.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] DUBAI SPORT 1 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584486.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] DUBAI SPORT 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584485.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] DUBAI SPORT 3 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584484.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] ELHEDDAF
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584483.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] IRAQIA SPORT UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584482.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] JORDAN SPORT
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584481.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] KAS SPORT 1 PLUS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584480.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] KSA SPORT 1 HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584479.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] KSA SPORT 2 HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584478.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] KSA SPORT 3 HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584477.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] KSA SPORT 4 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584476.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] KSA SPORTS 3 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584475.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] KUWAIT SPORT UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584474.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] KUWAIT SPORTS+ UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584473.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] NILE SPORT
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584471.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] NILEEN SPORT
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584470.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] OMAN SPORT TV
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584469.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] ON TIME SPORT UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584468.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] ON TIME SPORTS 2 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584467.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] ON TIME SPORTS 3 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584466.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] PALESTINE SPORT
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584465.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] SUDAN SPORT 1 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584461.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] YAS SPORT UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584460.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] SPORT",[AR] ZAMALEK SPORTS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584459.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",##### ABU DHABI SPORTS #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/756852.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] ABU DHABI SPORT 1 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/257489.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] ABU DHABI SPORT 2 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/257490.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] ABU DHABI SPORT 3 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/257491.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] AD SPORT EXTRA 1 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/608165.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] AD SPORT EXTRA 2 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/608164.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] AD SPORT ASIA 1 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/676456.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] AD SPORT ASIA 2 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/676457.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] ABU DHABI SPORT 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584508.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] ABU DHABI SPORT 1 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584507.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] ABU DHABI SPORT 2 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584506.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] ABU DHABI SPORT 3 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584505.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] ABU DHABI SPORT 4 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584504.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] AD SPORTS 2 HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584502.ts
-#EXTINF:0 tvg-id="ext" group-title="[AR] ABU DHABI SPORTS",[AR] AD SPORTS 3 HEVC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/584501.ts
-
-#EXTINF:0 tvg-id="SkySport1.de" group-title="[DE] SPORT",[DE] SKY SPORT 1 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/699776.ts
-#EXTINF:0 tvg-id="SkySport2.de" group-title="[DE] SPORT",[DE] SKY SPORT 2 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/699775.ts
-#EXTINF:0 tvg-id="SkySport2.de" group-title="[DE] SPORT",[DE] SKY SPORT 2 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/699774.ts
-#EXTINF:0 tvg-id="SkySport3.de" group-title="[DE] SPORT",[DE] SKY SPORT 3 HD [EVENTS-ONLY]
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/699753.ts
-#EXTINF:0 tvg-id="SkySport3.de" group-title="[DE] SPORT",[DE] SKY SPORT 3 UHD [EVENTS-ONLY]
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/699752.ts
-#EXTINF:0 tvg-id="SkySport4.de" group-title="[DE] SPORT",[DE] SKY SPORT 4 HD [EVENTS-ONLY]
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/699751.ts
-#EXTINF:0 tvg-id="SkySport4.de" group-title="[DE] SPORT",[DE] SKY SPORT 4 UHD [EVENTS-ONLY]
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/699750.ts
-#EXTINF:0 tvg-id="SkySport5.de" group-title="[DE] SPORT",[DE] SKY SPORT 5 HD [EVENTS-ONLY]
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/699749.ts
-#EXTINF:0 tvg-id="SkySport5.de" group-title="[DE] SPORT",[DE] SKY SPORT 5 UHD [EVENTS-ONLY]
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/699748.ts
-
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",##### UK ASTRO SPORTS #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828101.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] ASTRO SPORTS 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828098.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] ASTRO SPORTS 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828097.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] ASTRO SPORTS 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828096.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] ASTRO SPORTS 4
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828095.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] ASTRO SPORTS 5
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828094.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] ASTRO SUPERSPORTS 1 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828100.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] ASTRO SUPERSPORTS 2 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828099.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",##### UK DAZN SPORTS #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828005.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] DAZN EVENT 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828004.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] DAZN EVENT 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828003.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] DAZN EVENT 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828002.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] DAZN EVENT 4
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828001.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] DAZN EVENT 5
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828000.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] DAZN EVENT 6
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827999.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] DAZN EVENT 7
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827998.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",##### UK HUB SPORTS #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827983.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827982.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827981.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 3 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827980.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827979.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 4
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827978.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 5
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827977.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 6
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827976.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 7
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827975.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 8
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827974.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 9
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827973.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 10
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827972.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] HUB PREMIER 11
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827971.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",##### UK MOLA SPORTS #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827997.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827996.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827995.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827994.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 4
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827993.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 5
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827992.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 6
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827991.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 7
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827990.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 8
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827989.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 9
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827988.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 10
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827987.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 11
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827986.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 12
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827985.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] MOLA 13
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827984.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",##### UK NOW SPORTS #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827943.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK NOW SPORTS 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827932.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK NOW SPORTS 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827931.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK NOW SPORTS 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827930.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK NOW SPORTS 4
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827929.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK NOW SPORTS 4K 616
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827942.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK NOW SPORTS 4K 617
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827941.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK NOW SPORTS 5
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827928.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK NOW SPORTS 6
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827927.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK NOW SPORTS 7
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827926.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK PREMIER SPORTS 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827940.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK PREMIER SPORTS 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827939.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK PREMIER SPORTS 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827938.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK PREMIER SPORTS 4
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827937.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK PREMIER SPORTS 5
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827936.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK PREMIER SPORTS 6
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827935.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK PREMIER SPORTS 7
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827934.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] NOW HK PREMIER SPORTS 8
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/827933.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",##### UK PEACKOCK SPORTS #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828056.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK NBCSPORTS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828055.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK PREMIERLEAGUE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828054.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828053.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828052.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828051.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 4
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828050.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 5
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828049.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 6
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828048.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 7
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828047.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 8
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828046.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 9
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828045.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 10
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828044.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 11
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828043.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 12
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828042.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] WORLD SPORTS",[UK] PEACOCK 13
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828041.ts
-
-#EXTINF:0 tvg-id="SkySportF1.it" group-title="[UK] FORMULA 1 + MOTO GP",[F1] SKY SPORTS FORMULA 1 HD IT
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134462.ts
-#EXTINF:0 tvg-id="SkySportF1.de" group-title="[UK] FORMULA 1 + MOTO GP",[F1] SKY SPORTS F1 HD DE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134461.ts
-#EXTINF:0 tvg-id="SkySportsF1.uk" group-title="[UK] FORMULA 1 + MOTO GP",[F1] SKY SPORTS F1 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134460.ts
-#EXTINF:0 tvg-id="SkySportsF1.uk" group-title="[UK] FORMULA 1 + MOTO GP",[F1] SKY SPORTS F1 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134459.ts
-#EXTINF:0 tvg-id="SkySportsF1.uk" group-title="[UK] FORMULA 1 + MOTO GP",[F1] SKY SPORTS F1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134458.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP ON BOARD 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134521.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP ON BOARD 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134522.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP ON BOARD 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134523.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP ON BOARD 4
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134524.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP EVENT 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134518.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP EVENT 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134519.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP EVENT 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134520.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP LIVE TIMING
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134517.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP LIVE TRACKING
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134516.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP COMMENTARY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134515.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP AMBIENT
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134514.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP HELICOPTER
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134513.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP 360
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134512.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] FORMULA 1 + MOTO GP",[GP] MOTOGP CANAL+
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1134511.ts
-
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",##### [UK] EPL #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/766094.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL ARSENAL
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764306.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL ASTON VILLA
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764307.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL AFC BOURNEMOUTH
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764308.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL BRENTFORD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764309.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL BRIGHTON
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764310.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL CRYSTAL PALACE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764312.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EFL : SHEFFIELD UNITED FC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/761933.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EFL : LUTON TOWN FC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/761945.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL CHELSEA
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764311.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL FULHAM
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764314.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",UK - EPL LEEDS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1299232.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL EVERTON
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764313.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL LIVERPOOL
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764316.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL MANCHESTER CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764317.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL MANCHESTER UTD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764318.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL NEWCASTLE UTD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764319.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL NOTTINGHAM FOREST
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764320.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL TOTTENHAM
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764322.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL WEST HAM
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764323.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EPL SOCCER",[UK] EPL WOLVERGAMPTON WANDERERS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/764324.ts
-
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",##### UK CHAMPIONSHIP #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291710.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] LEICESTER CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291709.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] IPSWICH TOWN
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291708.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] WREXHAM
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291707.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] WEST BROMWICH ALBION
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291706.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] WATFORD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291705.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] SWANSEA CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291704.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] STOKE CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291703.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] SOUTHAMPTON
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291702.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] SHEFFIELD WEDNESDAY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291701.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] SHEFFIELD UNITED
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291700.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] QUEENS PARK RANGERS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291699.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] PRESTON NORTH END
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291698.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] PORTSMOUTH
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291697.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] OXFORD UNITED
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291696.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] NORWICH CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291695.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] MILLWALL
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291694.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] MIDDLESBROUGH
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291693.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] HULL CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291692.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] DERBY COUNTY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291691.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] COVENTRY CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291690.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] CHARLTON ATHLETIC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291689.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] BRISTOL CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291688.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] LACKBURN ROVERS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291687.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-CHAMP] BIRMINGHAM CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291686.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",No name
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291685.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] WYCOMBE WANDERERS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291684.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] WIGAN ATHLETIC
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291683.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] STOCKPORT COUNTY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291682.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] STEVENAGE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291681.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] ROTHERHAM UNITED
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291680.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] READING
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291679.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] PORT VALE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291678.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] PLYMOUTH ARGYLE
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291677.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] PETERBOROUGH UNITED
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291676.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] NORTHAMPTON TOWN
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291675.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] MANSFIELD TOWN
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291674.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] LUTON TOWN
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291673.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] LINCOLN CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291672.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] LEYTON ORIENT
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291671.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] HUDDERSFIELD TOWN
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291670.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] EXETER CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291669.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] DONCASTER ROVERS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291668.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] CARDIFF CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291667.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] BURTON ALBION
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291666.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] BRADFORD CITY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291665.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] BOLTON WANDERERS
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291664.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] BLACKPOOL
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291663.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] BARNSLEY
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291662.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EFL SOCCER",[UK-L1] AFC WIMBLEDON
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1291661.ts
-
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 17 - Strasbourg vs Breidablik 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988178.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 18 - Zrijnski vs Rapid Vienna 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988179.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA  | 19 - Women’s UCL Play Off Draw 12:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988180.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 20 - Breidablik vs Shamrock Rovers 5:45pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988181.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 21 - Drita vs Az 5:45pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988182.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 22 - Fiorentina vs Dynamo Kyiv 5:45pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988183.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 23 - Hacken vs Aek Larnaca 5:45pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988184.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 24 - Jagiellonia vs Rayo Vallecano 5:45pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988185.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 25 - Noah vs Legia Warszawa 5:45pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988186.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 26 - Samsunspor vs Aek Athens 5:45pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988187.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 27 - Shkendija vs Sk Slovan 5:45pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988188.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 28 - Universitatea Craiova vs Sparta Prague 5:45pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988189.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 29 - Aberdeen vs Strasbourg 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988190.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 30 - Hamrun Spartans vs Shakhtar 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988191.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 31 - Kups vs Lausanne 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988192.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 32 - ARSENAL - ATHLETIC CLUB BILBAO | Sat 09 Aug 15:45
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988193.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA  | 01 - Conference League Knockout Draw 12:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988194.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA  | 02- Aek Larnaca vs Shkendija 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988195.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 03 - Az vs Jagiellonia 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988196.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 04 - Celje vs Shelbourne 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988197.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 05 - Crystal Palace vs KuPS 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988198.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 06 - Dynamo Kyiv vs noah 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988199.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 07 - Lausanne vs Fiorentina 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988200.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 08 - Legia Warszawa vs Lincoln Red IMPS 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988201.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 09 -  Mainz vs Samsunspor 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988202.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA |10 - Omonia Nicosia vs Rakow Czestochowa 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988203.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 11 - Rayo Vallecano vs Drita 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988204.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 12 - Shakhtar vs Rijeka 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988173.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 13 - Shamrock Rovers vs Hamrun Spartans 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988175.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",UEFA | 14 - Siga Olomuc vs Lech Poznan 8:00pm
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/988176.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",##### [UK] BT SPORTS EX UHD #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/578040.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",[UK] BT OFFICE FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/578039.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",[UK] BT SPORTS EXTRA 1 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/578038.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",[UK] BT SPORTS EXTRA 2 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/578037.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",[UK] BT SPORTS EXTRA 3 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/578036.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",[UK] BT SPORTS EXTRA 4 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/578035.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",[UK] BT SPORTS EXTRA 5 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/578034.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",[UK] BT SPORTS EXTRA 6 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/578033.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] PPV EVENTS",[UK] ITV OFFICE UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/578032.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",##### SKY STORE PREMIERE #####
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006750.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE INFO HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006751.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 1 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006752.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 2  HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006753.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 3 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006754.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 4 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006755.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 5 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006756.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 6 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006757.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 7 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006758.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 8 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006759.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 9 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006760.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 10  HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006761.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 11 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006762.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK]  SKY STORE PREMIERE 12 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006763.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 13 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006764.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 14 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006765.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 15 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006766.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 16 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006767.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 17 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006768.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK]  SKY STORE PREMIERE 18 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006769.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 19 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006770.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 20 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006771.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 21 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1006772.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 22 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1076921.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 23 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1076920.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 24 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1076919.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK]  SKY STORE PREMIERE 25 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1076918.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 26 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1076917.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 27 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1076916.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK]  SKY STORE PREMIERE 28 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1076915.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 30 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1076914.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY STORE",[UK] SKY STORE PREMIERE 30 HD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1076913.ts
-
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 1
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139610.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 2
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139609.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 3
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139608.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 4
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139607.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 5
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139606.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 6
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139605.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 7
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139604.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 8
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139603.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 9
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139602.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 10
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139601.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 11
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139600.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 12
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139599.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 13
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139598.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 14
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139597.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 15
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139596.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 16
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139595.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 17
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139594.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 18
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139593.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 19
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139592.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 20
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139591.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 21
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139590.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 22
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139589.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 23
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139588.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 24
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139587.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 25
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139586.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 26
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139585.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 27
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139584.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 28
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139583.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 29
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139582.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 30
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139581.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 31
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139580.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 32
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139579.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 33
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139578.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 34
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139577.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 35
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139576.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 36
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139575.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 37
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139574.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 38
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139573.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 39
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139572.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] SKY SPORT+",Sky Sport+ 40
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1139571.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 1 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828314.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 2 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828313.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 3 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828312.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 4 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828311.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 5 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828310.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 6 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828309.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 7 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828308.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 8 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828307.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 9 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828306.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK]  EUROSPORT XTRA 10 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828305.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 11 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828304.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 12 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828303.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 13 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828302.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 14 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828301.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 15 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828300.ts
-#EXTINF:0 tvg-id="ext" group-title="[UK] EUROSPORT XTRA",[UK] EUROSPORT XTRA 16 FHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/828299.ts
-
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] MY SPORTS 1 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/259451.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] MY SPORTS 2 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/259452.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] MY SPORTS 3 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/259453.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] MY SPORTS 4 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/259454.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] MY SPORTS 5 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/259455.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] MY SPORTS 6 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/259456.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] MY SPORTS 7 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/259457.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] MY SPORTS 8 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/259458.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] MY SPORTS 9 UHD
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/259459.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] BLUE SPORT 1 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/699362.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] BLUE SPORT 2 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/699361.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] BLUE SPORT 3 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1164612.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] BLUE SPORT 4 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1164611.ts
-#EXTINF:0 tvg-id="ext" group-title="[SW] SWISS FHD",[SW] BLUE SPORT 5 4K
-http://a9.lion.wine:80/live/Tony9100/QuEK1174/1164610.ts
-
-
-
-
+#EXTM3U x-generator="https://m3u4u.com/"
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://pngimage.net/wp-content/uploads/2018/06/logo-sport-png-6.png" tvg-id="",##### AR - SPORT #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584511.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/606586.png" tvg-id="",AR - EXTRA ACTION 4K
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/606586.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/614442.png" tvg-id="",AR - AL RABIAA SPORT UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/614442.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/703180.png" tvg-id="",AR - LIBYA SPORT 1 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/703180.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584509.png" tvg-id="",AR - LIBYA SPORT 2 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584509.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584498.png" tvg-id="",AR - AL KASS 1 HEVC
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584498.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584496.png" tvg-id="",AR - AL KASS 2 HEVC
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584496.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/1205204.png" tvg-id="AlKassThree.qa",AR - AL KASS 3 HEVC
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1205204.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584494.png" tvg-id="",AR - AL KASS 4 HEVC
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584494.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/881895.png" tvg-id="",AR - AL KASS 9 4K (LIVE EVENT ONLY)
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/881895.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/881894.png" tvg-id="",AR - AL KASS 9 HD (LIVE EVENT ONLY)
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/881894.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584491.png" tvg-id="",AR - BAHRAIN SPORT 1 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584491.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584490.png" tvg-id="",AR - BAHRAIN SPORT 2 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584490.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584489.png" tvg-id="",AR - DUBAI RACING 1 TV HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584489.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584488.png" tvg-id="",AR - DUBAI RACING 2
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584488.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584487.png" tvg-id="",AR - DUBAI RACING 3
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584487.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584486.png" tvg-id="",AR - DUBAI SPORT 1 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584486.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584485.png" tvg-id="",AR - DUBAI SPORT 2
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584485.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584484.png" tvg-id="",AR - DUBAI SPORT 3 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584484.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/584483.png" tvg-id="",AR - ELHEDDAF
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584483.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/iraqiasporthd.png" tvg-id="",AR - IRAQIA SPORT UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584482.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/jordansporthd.png" tvg-id="",AR - JORDAN SPORT
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584481.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/ksasportsplus1.png" tvg-id="",AR - KAS SPORT 1 PLUS
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584480.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/ksasport1.png" tvg-id="",AR - KSA SPORT 1 HEVC
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584479.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/ksasports2.png" tvg-id="",AR - KSA SPORT 2 HEVC
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584478.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/ksasports3hd.png" tvg-id="",AR - KSA SPORT 3 HEVC
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584477.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/ksasports4hd.png" tvg-id="",AR - KSA SPORT 4 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584476.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/ksasports3hd.png" tvg-id="",AR - KSA SPORTS 3 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584475.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/kuwaitsports.png" tvg-id="",AR - KUWAIT SPORT UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584474.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/kuwaitsportplus.png" tvg-id="",AR - KUWAIT SPORTS+ UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584473.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/AFRICA/NILE-SPORT-LQ.png" tvg-id="",AR - NILE SPORT
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584471.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/AFRICA/NILE-SPORT-LQ.png" tvg-id="",AR - NILEEN SPORT
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584470.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/AFRICA/OMAN-SPORT.png" tvg-id="",AR - OMAN SPORT TV
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584469.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/logos/ON-TIME-SPORT.png" tvg-id="",AR - ON TIME SPORT UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584468.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/logos/ON-TIME-SPORTS-2.png" tvg-id="",AR - ON TIME SPORTS 2 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584467.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/logos/ON-TIME-SPORT.png" tvg-id="",AR - ON TIME SPORTS 3 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584466.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/palestinesport.png" tvg-id="",AR - PALESTINE SPORT
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584465.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/arabic/SUDAN-SPORT-1.png" tvg-id="",AR - SUDAN SPORT 1 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584461.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="https://logo.protv.cc/piconsnew/yassports.png" tvg-id="",AR - YAS SPORT UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584460.ts
+#EXTINF:-1 group-title="|AR| SPORT" tvg-logo="http://51.158.145.100/picons/logos/logos/ZAMALEK-SPORTS.png" tvg-id="",AR - ZAMALEK SPORTS
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/584459.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/UK.png" tvg-id="",##### [UK] SPORTS UHD #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/578002.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSMAINEVENTS.png" tvg-id="",UK - SKY SPORTS MAIN EVENTS UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577997.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSPL.png" tvg-id="SkySportsPremiereLeague.uk",UK - SKY SPORTS PL UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577996.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSFOOTBALL.png" tvg-id="Sky.Sports.Football.HD.uk",UK - SKY SPORTS FOOTBALL UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577995.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSNEWS.png" tvg-id="SkySportsNews.uk",UK - SKY SPORTS NEWS UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577994.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSNFL.png" tvg-id="Sky.Sports.NFL.uk",UK - SKY SPORTS NFL UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577993.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSARENA.png" tvg-id="SkySportsArena.uk",UK - SKY SPORTS ARENA UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577992.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSCRICKET.png" tvg-id="SkySportsCricket.uk",UK - SKY SPORTS CRICKET UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577991.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSDARTS.png" tvg-id="SkySportsF1.uk",UK - SKY SPORTS DARTS UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577990.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSMIX.png" tvg-id="SkySportsMix.uk",UK - SKY SPORTS MIX HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577989.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSRACING.png" tvg-id="SkySportsRacing.uk",UK - SKY SPORTS RACING UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577988.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSGOLF.png" tvg-id="SkySportsGolf.uk",UK - SKY SPORTS GOLF UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577987.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/TNTSPORTS1.png" tvg-id="TNTSport1.uk",UK - TNT SPORTS 1 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/578001.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/TNTSPORTS2.png" tvg-id="TNTSport2.uk",UK - TNT SPORTS 2 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/578000.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/TNTSPORTS3.png" tvg-id="TNTSport3.uk",UK - TNT SPORTS 3 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577999.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/TNTSPORTS4.png" tvg-id="TNTSport4.uk",UK - TNT SPORTS 4 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/782732.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/TNTSPORTULTIMATE.png" tvg-id="TNTUltimate.uk",UK - TNT SPORT ULTIMATE
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/804331.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/BTBOXOFFICE.png" tvg-id="",UK - BT BOX OFFICE HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/783987.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/TNTSPORTSESPN.png" tvg-id="BTSport4ESPN.uk",UK - TNT SPORTS ESPN UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577998.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT 1 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/766852.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT 2 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/766853.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT 3 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/766854.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT 4 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/766855.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/EUROSPORT1.png" tvg-id="Eurosport1.uk",UK - EUROSPORT 1 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577985.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/EUROSPORT2.png" tvg-id="Eurosport2.uk",UK - EUROSPORT 2 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577984.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/LFC.png" tvg-id="uk.425 LFCTV HD",UK - LFC TV
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577953.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERSPORTLALIGA.png" tvg-id="",UK - PREMIER SPORT LALIGA TV UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577983.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERSPORTS1.png" tvg-id="ViaplaySports1.uk",UK - PREMIER SPORTS 1 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577982.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERSPORTS2.png" tvg-id="ViaplaySports2.uk",UK - PREMIER SPORT 2 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577981.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/CHELSEA.png" tvg-id="",UK - CHELSEA TV UHD [LIVE ON MATCHES]
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577980.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/UK.png" tvg-id="",##### [UK]  SKY SPORTS FHD #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577979.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/RANGERS.png" tvg-id="",UK - RANGERS TV LIVE EVENT
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/755223.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/CELTIC.png" tvg-id="",UK - CELTIC TV
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/759746.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSMAINEVENT.png" tvg-id="SkySportsMainEvent.uk" tv_archive="1" catchup="default" tv_archive_duration="2" catchup-days="2",UK - SKY SPORTS MAIN EVENT FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577978.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSPL.png" tvg-id="SkySportsPremiereLeague.uk",UK - SKY SPORTS PL FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577977.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSFOOTBALL.png" tvg-id="Sky.Sports.Football.HD.uk",UK - SKY SPORTS FOOTBALL FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577976.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSNFL.png" tvg-id="Sky.Sports.NFL.uk",UK - SKY SPORTS NFL FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577975.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSARENA.png" tvg-id="SkySportsArena.uk",UK - SKY SPORTS ARENA FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577974.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSCRICKET.png" tvg-id="SkySportsCricket.uk",UK - SKY SPORTS CRICKET FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577973.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSDARTS.png" tvg-id="SkySportsF1.uk",UK - SKY SPORTS DARTS FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577972.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSGOLF.png" tvg-id="SkySportsGolf.uk",UK - SKY SPORTS GOLF FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577971.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSMIX.png" tvg-id="SkySportsMix.uk",UK - SKY SPORTS MIX FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577970.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSNEWS.png" tvg-id="SkySportsNews.uk",UK - SKY SPORTS NEWS FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577969.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSRACING.png" tvg-id="SkySportsRacing.uk",UK - SKY SPORTS RACING FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577968.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSACTION.png" tvg-id="",UK - SKY SPORTS ACTION FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/726827.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPOIRTSTENNIS.png" tvg-id="SkySportsTennis.uk",UK - SKY SPORTS TENNIS HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1089330.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/TNTSPORTS1.png" tvg-id="TNTSport1.uk",UK - TNT SPORTS 1 FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577967.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/TNTSPORTS2.png" tvg-id="TNTSport2.uk",UK - TNT SPORTS 2 FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577966.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/TNTSPORTS3.png" tvg-id="TNTSport3.uk",UK - TNT SPORTS 3 FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577965.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/TNTSPORTSESPN.png" tvg-id="BTSport4ESPN.uk",UK - TNT SPORTS ESPN FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577964.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/EUROSPORT1.png" tvg-id="Eurosport1.uk",UK - EUROSPORT 1 FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577963.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/EUROSPORT2.png" tvg-id="Eurosport2.uk",UK - EUROSPORT 2 FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577962.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERSPORTLALIGA.png" tvg-id="",UK - PREMIER SPORT LALIGA TV FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577961.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/VIAPLAY.png" tvg-id="ViaplaySports1.uk",UK - VIAPLAY SPORT 1 FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577960.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERSPORTS2.png" tvg-id="ViaplaySports2.uk",UK - PREMIER SPORTS 2 FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577959.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PDCDARTS.png" tvg-id="",UK - PDC DARTS TV 1 (Event Only)
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/854422.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/MUTV.png" tvg-id="",UK - MUTV
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/754447.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/RACING.png" tvg-id="RacingUK.uk",UK - RACING UK FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577958.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/MANUNITED.png" tvg-id="",UK - MAN UNITED FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577952.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PDCDARTS.png" tvg-id="",UK - PDC DARTS TV 1 (Event Only) (2)
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577951.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/RMTV.png" tvg-id="",UK - RMTV
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577950.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/WWELIVE.png" tvg-id="",UK - WWE LIVE FHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577949.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/UK.png" tvg-id="",##### [UK] SKY SPORTS SD #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577948.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSMAINEVENT.png" tvg-id="SkySportsMainEvent.uk",UK - SKY SPORTS MAIN EVENT
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577947.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSTOREPREMIERE.png" tvg-id="SkySportsPremiereLeague.uk",UK - SKY SPORTS PREMIER LEAGUE
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577946.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSNFL.png" tvg-id="Sky.Sports.NFL.uk",UK - SKY SPORTS NFL
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577945.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSARENA.png" tvg-id="SkySportsArena.uk",UK - SKY SPORTS ARENA
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577944.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSCRICKET.png" tvg-id="SkySportsCricket.uk",UK - SKY SPORTS CRICKET
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577943.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSDARTS.png" tvg-id="SkySportsF1.uk",UK - SKY SPORTS DARTS
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577942.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSFOOTBALL.png" tvg-id="Sky.Sports.Football.HD.uk",UK - SKY SPORTS FOOTBALL
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577941.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSGOLF.png" tvg-id="SkySportsGolf.uk",UK - SKY SPORTS GOLF
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577940.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSMIX.png" tvg-id="SkySportsMix.uk",UK - SKY SPORTS MIX
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577939.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSNEWS.png" tvg-id="SkySportsNews.uk",UK - SKY SPORTS NEWS
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577938.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSRACING.png" tvg-id="SkySportsRacing.uk",UK - SKY SPORTS RACING
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577937.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT EVENTS UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577935.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/UK.png" tvg-id="",##### [UK] SUPER SPORTS #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577936.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="AstroSuperSport.my",UK - SUPERSPORT 4K
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/782724.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORTMAXIMO.png" tvg-id="",UK - SUPERSPORT MAXIMO UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577934.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORTACTION.png" tvg-id="",UK - SUPERSPORT ACTION UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577933.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORTSPLAY1.png" tvg-id="",UK - SUPER SPORT PLAY 1 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577932.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORTSPLAY1.png" tvg-id="",UK - SUPERSPORT PLAY 2 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577931.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORTPL.png" tvg-id="",UK - SUPERSPORT PL UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577930.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT LIGA UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577929.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORTTENNIS.png" tvg-id="",UK - SUPERSPORT TENNIS UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577928.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT CRICKET UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577916.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORTBLITZ.png" tvg-id="",UK - SUPERSPORT BLITZ UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577927.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT PSL UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577926.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT GOLF UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577925.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT GRANDSTAND UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577924.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT VARIETY 2 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577923.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT VARIETY 1 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577922.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT MOTORSPORT UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577921.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT FOOTBALL UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577920.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT VARIETY 4 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577919.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT VARIETY 3 UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577918.ts
+#EXTINF:-1 group-title="|UK| SPORTS" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SUPERSPORT.png" tvg-id="",UK - SUPERSPORT RUGBY UHD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/577917.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/UK.png" tvg-id="",##### [UK] EPL #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/766094.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERELEAGUE.png" tvg-id="",EPL - PREMIERE LEAGUE 1
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1178467.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERELEAGUE.png" tvg-id="",EPL - PREMIERE LEAGUE 2
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1178466.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERELEAGUE.png" tvg-id="",EPL - PREMIERE LEAGUE 3
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1178465.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERELEAGUE.png" tvg-id="",EPL - PREMIERE LEAGUE 4
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1178464.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERELEAGUE.png" tvg-id="",EPL - PREMIERE LEAGUE 5
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1178463.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERELEAGUE.png" tvg-id="",EPL - PREMIERE LEAGUE 6
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1178462.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERELEAGUE.png" tvg-id="",EPL -  PREMIERE LEAGUE 7
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1178461.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERELEAGUE.png" tvg-id="",EPL - PREMIERE LEAGUE 8
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1178460.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERELEAGUE.png" tvg-id="",EPL - PREMIERE LEAGUE 9
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1178459.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/PREMIERELEAGUE.png" tvg-id="",EPL - PREMIERE LEAGUE 10
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1178458.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="https://upload.wikimedia.org/wikipedia/sco/thumb/c/c2/West_Ham_United_FC_logo.svg/1200px-West_Ham_United_FC_logo.svg.png" tvg-id="",UK - EPL IPSWICH
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764323.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/EPLWOLVERGAMPTONWANDERERS.png" tvg-id="",UK - EPL HULL
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764324.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="https://upload.wikimedia.org/wikipedia/hif/6/6d/Tottenham_Hotspur.png" tvg-id="",UK - EPL TOTTENHAM
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764322.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/NOTTINGHAMFOREST.png" tvg-id="",UK - EPL NOTTINGHAM FOREST
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764320.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="https://upload.wikimedia.org/wikipedia/hif/2/25/Newcastle_United_Logo.png" tvg-id="",UK - EPL NEWCASTLE UTD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764319.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="https://upload.wikimedia.org/wikipedia/hif/f/ff/Manchester_United_FC_crest.png" tvg-id="",UK - EPL MANCHESTER UTD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764318.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/MANCHESTERCITY.png" tvg-id="",UK - EPL MANCHESTER CITY
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764317.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="https://upload.wikimedia.org/wikipedia/hif/b/bd/Liverpool_FC.png" tvg-id="",UK - EPL LIVERPOOL
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764316.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/FULHAM.png" tvg-id="",UK - EPL FULHAM
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764314.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="https://upload.wikimedia.org/wikipedia/hif/c/c1/Crystal_Palace_FC_logo.png" tvg-id="",UK - EPL CRYSTAL PALACE
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764312.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UK/1893285.png" tvg-id="",UK - EPL LEEDS
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1299232.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="https://upload.wikimedia.org/wikipedia/sco/thumb/7/7c/Everton_FC_logo.svg/1200px-Everton_FC_logo.svg.png" tvg-id="",UK - EPL EVERTON
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764313.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="https://upload.wikimedia.org/wikipedia/sco/thumb/c/cc/Chelsea_FC.svg/2048px-Chelsea_FC.svg.png" tvg-id="",UK - EPL CHELSEA
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764311.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/BRIGHTON.png" tvg-id="",UK - EPL BRIGHTON
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764310.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="https://iconape.com/wp-content/png_logo_vector/afc-bournemouth-logo.png" tvg-id="",UK - EPL AFC BOURNEMOUTH
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764308.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/BURNLEY.png" tvg-id="",UK - EPL COVENTRY
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/761945.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UK/1903316.png" tvg-id="",UK - EPL SUNDERLAND
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/761933.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/2/2a/Brentford_FC_crest.svg/1200px-Brentford_FC_crest.svg.png" tvg-id="",UK - EPL BRENTFORD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764309.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/EPLASTONVILLA.png" tvg-id="",UK - EPL ASTON VILLA
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764307.ts
+#EXTINF:-1 group-title="|UK| EPL SOCCER" tvg-logo="https://upload.wikimedia.org/wikipedia/hif/8/82/Arsenal_FC.png" tvg-id="",UK - EPL ARSENAL
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/764306.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/UK.png" tvg-id="",##### UK CHAMPIONSHIP #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291710.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Burnley
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408655.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Wrexham
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408654.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Wolverhampton Wanderers
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408653.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | West Ham United
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408652.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | West Bromwich Albion
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408651.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Watford
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408650.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Swansea City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408649.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Stoke City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408648.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Southampton
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408647.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Sheffield United
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408646.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Queens Park Rangers
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408645.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Preston North End
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408644.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Portsmouth
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408643.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Norwich City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408642.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Millwall
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408641.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Middlesbrough
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408640.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Lincoln City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408639.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Derby County
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408638.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Charlton Athletic
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408637.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Cardiff City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408636.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Bristol City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408635.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Bolton Wanderers
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408634.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Blackburn Rovers
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408633.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",CHAMP | Birmingham City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408632.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/UK.png" tvg-id="",##### UK LEAGUE ONE #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291685.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Wycombe Wanderers
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408704.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Wigan Athletic
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408703.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Stockport County
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408702.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Stevenage
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408701.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Sheffield Wednesday
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408700.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Reading
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408699.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Plymouth Argyle
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408698.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Peterborough United
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408697.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Oxford United
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408696.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Notts County
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408695.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | MK Dons
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408694.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Mansfield Town
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408693.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Luton Town
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408692.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Leyton Orient
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408691.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Leicester City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408690.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Huddersfield Town
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408689.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Doncaster Rovers
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408688.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Cambridge United
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408687.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Burton Albion
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408686.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Bromley
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408685.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Bradford City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408684.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Blackpool
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408683.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | Barnsley
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408682.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L1 | AFC Wimbledon
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408681.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/UK.png" tvg-id="",##### UK LEAGUE TWO #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291660.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | York City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408680.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Walsall
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408679.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Tranmere Rovers
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408678.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Swindon Town
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408677.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Shrewsbury Town
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408676.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Salford City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408675.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Rotherham United
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408674.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Rochdale
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408673.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Port Vale
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408672.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Oldham Athletic
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408671.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Northampton Town
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408670.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Newport County
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408669.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Grimsby Town
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408668.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Gillingham
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408667.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Fleetwood Town
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408666.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Exeter City
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408665.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Crewe Alexandra
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408664.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Crawley Town
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408663.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Colchester United
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408662.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Chesterfield
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408661.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Cheltenham Town
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408660.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Bristol Rovers
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408659.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Barnet
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408658.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | Accrington Stanley
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1408657.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",L2 | SWINDON TOWN (2)
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291657.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 1 : Final Oldham vs Southend // UK Sun 1 Jun 3:00pm // ET Sun 1 Jun 10:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291635.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 2 : Boreham Wood vs Maidstone // UK Sun 18 May 11:30am // ET Sun 18 May 6:30am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291634.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 3 : Scunthorpe vs Chester // UK Sun 18 May 3:00pm // ET Sun 18 May 10:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291633.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 4 : Altrincham vs Tamworth // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291632.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 5 : Braintree vs Rochdale // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291631.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 6 : Eastleigh vs York // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291630.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 7 : Gateshead vs Southend // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291629.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 8 : Hartlepool vs Forest Green // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291628.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 9 : Maidenhead vs Boston // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291627.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 10 : Oldham vs Ebbsfleet // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291626.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",National League 11 : Solihull Moors vs Dagenham & Redbridge // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291625.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 12 : Sutton vs Woking // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291624.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 13 : Wealdstone vs FC Halifax Town // UK Mon 5 May 2:00pm // ET Mon 5 May 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291623.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 14 : WestonsuperMare vs Truro // UK Mon 21 Apr 2:00pm // ET Mon 21 Apr 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291622.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 15 : Worthing vs Dorking // UK Mon 21 Apr 2:00pm // ET Mon 21 Apr 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291621.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 16 : Kidderminster Harriers vs Hereford // UK Mon 21 Apr 2:00pm // ET Mon 21 Apr 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291620.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 17 : Scunthorpe vs Peterborough Sports // UK Mon 21 Apr 2:00pm // ET Mon 21 Apr 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291619.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League 18 : MultiMatch Live // UK Mon 21 Apr 2:00pm // ET Mon 21 Apr 9:00am
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291618.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 19
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291617.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 20
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291616.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 21
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291615.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 22
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291614.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 23
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291613.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 24
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291612.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 25
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291611.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 26
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291610.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 27
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291609.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 28
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291608.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 29
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291607.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 30
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291606.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 31
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291605.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 32
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291604.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 33
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291603.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 34
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291602.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 35
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291601.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 36
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291600.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 37
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291599.ts
+#EXTINF:-1 group-title="|UK| EFL SOCCER" tvg-logo="http://51.158.145.100/picons/logos/PPV/EFLSOCCER.png" tvg-id="",UK - National League : Event 38
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1291598.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 1
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409632.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 2
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409631.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 3
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409630.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 4
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409629.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 5
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409628.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 6
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409627.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 7
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409626.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 8
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409625.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 9
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409624.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 10
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409623.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 11
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409622.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 12
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409621.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 13
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409620.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 14
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409619.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 15
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409618.ts
+#EXTINF:-1 group-title="|UK| CYMRU FOOTBALL PPV" tvg-logo="http://51.158.145.100/picons/logos/PPV/CymrFootball.png" tvg-id="",Cymru Football 16
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1409617.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/UK.png" tvg-id="",##### EFL IFOLLOW REPLAY #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828234.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH HIGHLIGHTS HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828232.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 1 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828231.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 2 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828230.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 3 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828229.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 4 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828228.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 5 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828227.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 6 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828226.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 7 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828225.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 8 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828224.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 9 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828223.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 10 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828222.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 11 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828221.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY 12 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828220.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-CH REPLAY INFO HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828233.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/UK.png" tvg-id="",##### EFL L1 REPLAYS #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828219.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 1 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828217.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 2 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828216.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 3 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828215.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 4 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828214.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 5 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828213.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 6 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828212.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 7 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828211.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 8 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828210.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 9 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828209.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 10 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828208.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 11 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828207.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY 12 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828206.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L1 REPLAY INFO HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828218.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",##### EFL L2 REPLAYS #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828205.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 1 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828203.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 2 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828202.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 3 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828201.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 4 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828200.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 5 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828199.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 6 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828198.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 7 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828197.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 8 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828196.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 9 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828195.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 10 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828194.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 11 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828193.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY 12 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828192.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - EFL-L2 REPLAY INFO HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828204.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/UK.png" tvg-id="",##### PL REPLAYS #####
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828247.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL HIGHLIGHTS HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828245.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL REPLAY 1 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828244.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL REPLAY 2 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828243.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL REPLAY 3 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828242.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL REPLAY 4 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828241.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL REPLAY 5 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828240.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL REPLAY 6 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828239.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL REPLAY 7 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828238.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL REPLAY 8 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828237.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL REPLAY 9 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828236.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL REPLAY 10 HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828235.ts
+#EXTINF:-1 group-title="|UK| SOCCER REPLAY" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/REPLAY.png" tvg-id="",UK - PL REPLAY INFO HD
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/828246.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 1
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139610.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 2
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139609.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 3
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139608.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 4
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139607.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 5
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139606.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 6
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139605.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 7
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139604.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 8
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139603.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 9
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139602.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 10
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139601.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 11
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139600.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 12
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139599.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 13
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139598.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 14
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139597.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 15
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139596.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 16
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139595.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 17
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139594.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 18
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139593.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 19
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139592.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 20
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139591.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 21
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139590.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 22
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139589.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 23
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139588.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 24
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139587.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 25
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139586.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 26
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139585.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 27
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139584.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 28
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139583.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 29
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139582.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 30
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139581.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 31
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139580.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 32
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139579.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 33
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139578.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 34
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139577.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 35
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139576.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 36
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139575.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 37
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139574.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 38
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139573.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 39
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139572.ts
+#EXTINF:-1 group-title="|UK| SKY SPORT+" tvg-logo="http://103.176.90.118/picons/logos/logos/SkySports.png" tvg-id="",Sky Sport+ 40
+http://tv-sat.site:80/live/0045f64263/853e03a6c7f6/1139571.ts
